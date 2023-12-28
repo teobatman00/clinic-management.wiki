@@ -1,6 +1,6 @@
 ## Table of Contents
 
-- [Home](/)
+- [Home]()
 - [Description](Description)
 - **Features**
   - Patient Management
