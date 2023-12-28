@@ -1,13 +1,13 @@
 ## Table of Contents
 
-- [Home](wiki/)
-- [Description](wiki/Description)
+- [Home](/)
+- [Description](Description)
 - **Features**
   - Patient Management
-    - [Get List Patient](wiki/Get-List-Patient-Feature)
+    - [Get List Patient](Get-List-Patient-Feature)
     - Get Patient Detail
   - Invoice
   - Employees
   - Appointment Booking
 - **API**
-  - [Get List Patient](wiki/Get-List-Patient-API)
+  - [Get List Patient](Get-List-Patient-API)
