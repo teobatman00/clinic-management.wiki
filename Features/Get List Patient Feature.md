@@ -1,5 +1,3 @@
-## Feature - Get List Patient
-
 **Description:** Get List all patients in clinic
 
 **Data Flow**

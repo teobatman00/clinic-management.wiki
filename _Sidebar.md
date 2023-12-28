@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Description](Description)
+- [Database](Database)
 - **Features**
   - Patient Management
     - [Get List Patient](Get-List-Patient-Feature)

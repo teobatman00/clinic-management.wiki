@@ -1,5 +1,3 @@
-## Description
-
 Clinic management is like a digital hub for your healthcare practice. It streamlines tasks and improves efficiency in numerous ways:
 
 * **Patient Management:** Store and access patient data, schedule appointments, send reminders, and manage medical records electronically.
