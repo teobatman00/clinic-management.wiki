@@ -1,6 +1,6 @@
 **Description:** Get List all patients in clinic
 
-**Data Flow**
+**Flow Chart:**
 
 
 ```mermaid
