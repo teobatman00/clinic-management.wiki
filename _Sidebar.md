@@ -10,7 +10,13 @@
     - [Add New Patient](Add-New-Patient-Feature)
     - [Update Patient](Update-Patient-Feature)
     - [Delete Patient](Delete-Patient-Feature)
-  - Invoice
+  - Invoice Management
+  - Branch Management
+    - [Get List Branch](Get-List-Branch-Feature)
+    - [Get Branch Detail](Get-Branch-Detail-Feature)
+    - [Add New Branch](Add-New-Branch-Feature)
+    - [Update Branch](Update-Branch-Feature)
+    - [Delete Branch](Delete-Branch-Feature)
   - Employees
   - Appointment Booking
 - **API**
