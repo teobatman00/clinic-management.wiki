@@ -3,6 +3,7 @@
 - [Home](Home)
 - [Description](Description)
 - [Database](Database)
+- [Visit Process](Visit-Process)
 - **Features**
   - Patient Management
     - [Get List Patient](Get-List-Patient-Feature)
@@ -11,9 +12,11 @@
     - [Update Patient](Update-Patient-Feature)
     - [Delete Patient](Delete-Patient-Feature)
   - Invoice Management
+    - [Get List Invoice](Get-List-Invoice-Feature)
+    - [Get Invoice Detail](Get-Detail-Invoice-Feature)
   - Branch Management
     - [Get List Branch](Get-List-Branch-Feature)
-    - [Get Branch Detail](Get-Branch-Detail-Feature)
+    - [Get Branch Detail](Get-Detail-Branch-Feature)
     - [Add New Branch](Add-New-Branch-Feature)
     - [Update Branch](Update-Branch-Feature)
     - [Delete Branch](Delete-Branch-Feature)

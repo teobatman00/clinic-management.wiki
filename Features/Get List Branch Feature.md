@@ -6,7 +6,8 @@
 ```mermaid
 flowchart TB
   X((Start)) --> A(Client)
-  A -- request --> B[/Reponse list of data/]
-  B --> Z((End))
+  A -- request --> B[Query data]
+  B --> C[/Reponse list of data/]
+  C --> Z((End))
 
 ```
