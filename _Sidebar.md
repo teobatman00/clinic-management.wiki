@@ -22,5 +22,10 @@
     - [Delete Branch](Delete-Branch-Feature)
   - Employees
   - Appointment Booking
+    - [Get List Appointment Booking](Get-List-Appointment-Booking-Feature)
+    - [Get Appointment Booking Detail](Get-Appointment-Booking-Detail-Feature)
+    - [Add New Appointment Booking](Add-New-Appointment-Booking-Feature)
+    - [Update Appointment Booking](Update-Appointment-Booking-Feature)
+    - [Delete Appointment Booking](Delete-Appointment-Booking-Feature)
 - **API**
   - [Get List Patient](Get-List-Patient-API)
