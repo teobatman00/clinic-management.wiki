@@ -14,6 +14,9 @@
   - Invoice Management
     - [Get List Invoice](Get-List-Invoice-Feature)
     - [Get Invoice Detail](Get-Detail-Invoice-Feature)
+    - [Add New Invoice](Add-New-Invoice-Feature)
+    - [Update Invoice](Update-Invoice-Feature)
+    - [Delete Invoice](Delete-Invoice-Feature)
   - Branch Management
     - [Get List Branch](Get-List-Branch-Feature)
     - [Get Branch Detail](Get-Detail-Branch-Feature)
